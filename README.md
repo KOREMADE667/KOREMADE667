@@ -1,5 +1,5 @@
 [readme.md](https://github.com/user-attachments/files/30912397/readme.md)
-<img align="left" height="275px" src="https://cdn.discordapp.com/attachments/1585082560738754732/1585082856495915111/7K0bau0.gif?ex=6b2c5ef2&is=6b2b0d72&hm=9a26064904d08e9ad899924635c40b2257ac7d757e0562680b914112c548dda3&">
+<img align="left" height="275px" src="https://cdn.discordapp.com/attachments/1585082560738754732/1585086116258775234/SRzhpQ_carre_sans_bandes.gif?ex=6b2c61fb&is=6b2b107b&hm=78a0e924d9c466b3dfb19c2656788301b3008c4954ee5c1b626644b83ebfcda7&">
 
 ## Hi there, I'm Koremade! 👋
 ### Here's a bit about me:
